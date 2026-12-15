@@ -4,7 +4,7 @@ Status labels: Verified completed, Implemented but not tested, In progress, Plan
 
 | Component | Paper reference | Module | Status | Evidence |
 | --- | --- | --- | --- | --- |
-| Row normalisation (unit sphere) | Sec. 3.1, input X ⊂ S^(d-1) | `preprocessing.py` | In progress | |
+| Row normalisation (unit sphere) | Sec. 3.1, input X ⊂ S^(d-1) | `preprocessing.py` | In progress (tests pass, awaiting Makrand review) | `pytest tests/test_preprocessing.py`: 10 passed, 2026-12-15 |
 | Cosine distance | Sec. 3.1 | `distances.py` | Planned | |
 | Algorithm 2 (preprocessing) | Alg. 2 | `projections.py` | Planned | |
 | Lemma 1 numerical check | Lemma 1, App. B.1 | `tests/test_lemma1.py` | Planned | |
